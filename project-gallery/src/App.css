@@ -1,0 +1,101 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff99;
+  background-color: #0b0c0e;
+  line-height: 26px;
+}
+.app {
+  font-size: 14px;
+  margin-bottom: 26px;
+  color: white;
+  border-left: 5px solid #4b4c4e;
+  padding: 14px;
+}
+.app h1 {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 24px;
+  color: #e62429;
+  -webkit-text-stroke: 2px #ffffff;
+  paint-order: stroke fill;
+  text-shadow: 0 4px 14px rgba(230, 36, 41, 0.45);
+}
+.filbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 33px;
+}
+.filbar button {
+  background-color: #1c202c;
+  color: #d1d5db;
+  border: 1px solid #2e3446;
+  border-radius: 10px;
+  padding: 9px 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filbar button:hover {
+  background-color: #04060c;
+  color: white;
+}
+
+.filbar button.active {
+  background-color: #3d0cad;
+  border-color: #1a054b;
+  color: black;
+  font-weight: bolder;
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(autofill, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background-color: #181b24;
+  border: 1px solid #262b3b;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 15px;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #3fa3e6;
+}
+
+.card h3 {
+  font-size: medium;
+  color: white;
+}
+
+.card p {
+  font-size: medium;
+  color: #9ca3af;
+}
+
+.category {
+  align-items: flex-start;
+  background-color: #16033826;
+  color: #b9b9b9;
+  border: 1px solid #02022b59;
+  padding: 4px 10px;
+  font-weight: bold;
+  border-radius: 10px;
+}
