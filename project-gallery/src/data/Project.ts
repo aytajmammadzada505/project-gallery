@@ -3,72 +3,61 @@ export interface Project {
     title: string;
     description: string;
     category: string;
+    techology?: string;
+    githubLink?: string;
 }
 
 export const Categories: string[] = [
     'All',
-    'Marvel Seriallari',
-    'Marvel Filmleri'
+    'React ve JavaScript layiheleri',
+    'interface ve JavaScript layiheleri',
 ];
 
 export const Projects: Project[] = [
     {
         id: 1,
-        title: 'Loki',
-        description: 'The Time Variance Authority (TVA) and branching timelines',
-        category: 'Marvel Seriallari'
+        title: 'Redux',
+        description: 'Redux ile state idarə etmək və komponentlər arasında məlumat paylaşmaq',
+        techology: 'React, Redux, JavaScript',
+        category: 'React ve JavaScript layiheleri',
+        githubLink: 'https://github.com/aytajmammadzada505/redux'
     }, {
         id: 2,
-        title: 'WandaVision',
-        description: 'Strange sitcom-style events unfold in the town of Westview',
-        category: 'Marvel Seriallari'
+        title: 'Router',
+        description: 'Səhifələr arasında keçid etmək və URL-ləri idarə etmək üçün React Router istifadə etmək',
+        techology: 'React, JavaScript',
+        category: 'React ve JavaScript layiheleri',
+        githubLink: 'https://github.com/aytajmammadzada505/routes'
     },
     {
         id: 3,
-        title: 'Avengers: Endgame',
-        description: 'The Avengers face Thanos in the final battle to undo his actions',
-        category: 'Marvel Filmleri'
+        title: 'Next.js',
+        description: 'Next js əsaslı layihə',
+        techology: 'Next.js, CSS',
+        category: 'React ve JavaScript layiheleri',
+        githubLink: 'https://github.com/aytajmammadzada505/nextjs'
     },
     {
         id: 4,
-        title: 'Spider-Man: No Way Home',
-        description: 'The multiverse breaks open, bringing visitors from other worlds',
-        category: 'Marvel Filmleri'
+        title: 'Colors',
+        description: 'Rənglərlə işləyən interaktiv layihə',
+        techology: 'JavaScript, HTML, CSS',
+        category: 'interface ve JavaScript layiheleri',
+        githubLink: 'https://github.com/aytajmammadzada505/colors'
     },
     {
         id: 5,
-        title: 'Black Panther',
-        description: 'A new king protects his technologically advanced nation',
-        category: 'Marvel Filmleri'
-    }, 
+        title: 'Theme',
+        description: `White və Dark mode arasında keçid etmək üçün interaktiv layihə`,
+        techology: 'JavaScript, HTML, CSS',
+        category: 'interface ve JavaScript layiheleri',
+        githubLink: 'https://github.com/aytajmammadzada505/theme'
+    },
     {
         id: 6,
-        title: 'Doctor Strange',
-        description: 'A brilliant surgeon explores the mystical arts after a career-ending accident',
-        category: 'Marvel Filmleri'
-    },
-    {
-        id: 7,
-        title: 'Agatha All Along',
-        description: 'Agatha Harkness begins a dangerous journey down the Witches\' Road',
-        category: 'Marvel Seriallari'
-    },
-    {
-        id: 8,
-        title: 'VisionQuest',
-        description: 'Vision searches for answers about his identity and his purpose',
-        category: 'Marvel Seriallari'
-    },
-    {
-        id: 9,
-        title: 'Daredevil: Born Again',
-        description: 'Matt Murdock faces a dangerous conflict between justice and power',
-        category: 'Marvel Seriallari'
-    },
-    {
-        id: 10,
-        title: 'Deadpool & Wolverine',
-        description: 'A reluctant partnership puts two unlikely heroes on a mission that changes both worlds',
-        category: 'Marvel Filmleri'
-    }
-];
+        title: 'React',
+        description: 'React əsaslı layihə',
+        techology: 'React, JavaScript',
+        category: 'React ve JavaScript layiheleri',
+        githubLink: 'https://github.com/aytajmammadzada505/Reactest'
+    }]

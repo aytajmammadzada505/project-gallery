@@ -3,6 +3,10 @@ import { useEffect, useState } from 'react'
 import { Filter } from './components/Filter'
 import { Cards } from './components/Cards'
 import { Categories, Projects } from './data/Project'
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import About from './components/About'
+import Contact from './components/Contact'
 
 function App() {
   const [selectedCategory, setSelectedCategory] = useState<string>(() => {
@@ -20,13 +24,21 @@ function App() {
 
   return (
     <div className='app'>
-      <h1>Marvel Gallery</h1>
-      <Filter
-        categories={Categories}
-        onSelectedCategory={setSelectedCategory}
-        selectedCategory={selectedCategory}
-      />
-      <Cards projects={filteredProjects}></Cards>
+      <Navbar />
+      <main className='main-container'>
+        <Hero />
+        <About />
+        <Contact />
+      </main>
+      <section className="projects-section" id="projects">
+        <h1>Projects</h1>
+        <Filter
+          categories={Categories}
+          onSelectedCategory={setSelectedCategory}
+          selectedCategory={selectedCategory}
+        />
+        <Cards projects={filteredProjects} />
+      </section>
     </div>
   )
 }
