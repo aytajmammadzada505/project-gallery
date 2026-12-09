@@ -119,20 +119,25 @@ h2,
   margin-bottom: 1.4rem;
 }
 
+
 .hero {
-  margin-top: 2.25rem;
-  background-color: var(--panel-bg);
-  border: var(--comic-border);
-  box-shadow: var(--comic-shadow);
-  padding: 3.25rem 2.5rem;
+  margin-top: 0;
+  width: 100%;
+  min-height: calc(100vh - 68px);
+  background-color: #181818;
+  border-bottom: 4px solid var(--comic-ink);
+  padding: 0;
   position: relative;
   overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
 }
 
 .hero::before {
   content: "ISSUE #01";
   position: absolute;
-  top: 14px;
+  top: 18px;
   right: -32px;
   background-color: var(--marvel-red);
   color: #ffffff;
@@ -143,17 +148,44 @@ h2,
   border-top: 2px solid var(--comic-ink);
   border-bottom: 2px solid var(--comic-ink);
   transform: rotate(35deg);
+  z-index: 4;
+}
+
+.hero-content {
+  flex: 1 1 52%;
+  padding: 3.5rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  z-index: 2;
+}
+
+.hero-image {
+  flex: 1 1 48%;
+  min-height: 100%;
+  position: relative;
+  border-left: var(--comic-border);
+  overflow: hidden;
+}
+
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 100% center;
+  display: block;
 }
 
 .hero h1 {
   font-family: "Impact", "Arial Black", sans-serif;
-  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-size: clamp(2.2rem, 4.5vw, 3.3rem);
   text-transform: uppercase;
   letter-spacing: 0.03em;
   line-height: 1.1;
   margin-bottom: 0.9rem;
-  color: var(--comic-ink);
-  text-shadow: 3px 3px 0px var(--comic-yellow);
+  color: #ffffff;
+  text-shadow: 3px 3px 0px var(--comic-ink);
 }
 
 .hero .subtitle {
@@ -172,9 +204,9 @@ h2,
 }
 
 .hero p {
-  max-width: 580px;
+  max-width: 540px;
   font-size: 1.02rem;
-  color: var(--text-muted);
+  color: #e5e7eb;
   font-weight: 500;
   margin-bottom: 1.75rem;
 }
@@ -378,7 +410,21 @@ h2,
     gap: 0.65rem;
   }
 
-  .hero,
+  .hero {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .hero-content {
+    padding: 2rem 1.25rem;
+  }
+
+  .hero-image {
+    border-left: none;
+    border-top: var(--comic-border);
+    height: 260px;
+  }
+
   .title,
   .contact {
     padding: 1.75rem 1.25rem;
